@@ -1,0 +1,333 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0279612B-D1CC-4D7E-A743-F242F3BD6D15}|..\\UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\loq\\desktop\\nh\u00F3m11\\unittestproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmdungluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmdungluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmtocdo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmtocdo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmbanphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmbanphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0279612B-D1CC-4D7E-A743-F242F3BD6D15}|..\\UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\loq\\desktop\\nh\u00F3m11\\unittestproject1\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|UnitTestProject1||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|QuanLyCuaHangGameDienTu||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0279612B-D1CC-4D7E-A743-F242F3BD6D15}|..\\UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\loq\\desktop\\nh\u00F3m11\\unittestproject1\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmloa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmloa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmgiaiphap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmgiaiphap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmbanphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmbanphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmdungluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmdungluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmdangnhap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmdangnhap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmttbaotri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmttbaotri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\view\\frmttcalam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66C8A906-FC48-4A8C-8FBD-ABE714F7165D}|QuanLyCuaHangGameDienTu.csproj|solutionrelative:view\\frmttcalam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\UnitTestProject1\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "..\\UnitTestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T18:22:35.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmTocDo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmTocDo.cs",
+              "RelativeDocumentMoniker": "View\\frmTocDo.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmTocDo.cs [Design]",
+              "RelativeToolTip": "View\\frmTocDo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T03:04:43.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmDangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "View\\frmDangNhap.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmDangNhap.cs [Design]",
+              "RelativeToolTip": "View\\frmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:03:20.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:01:52.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmDungLuong.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmDungLuong.cs",
+              "RelativeDocumentMoniker": "View\\frmDungLuong.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmDungLuong.cs [Design]",
+              "RelativeToolTip": "View\\frmDungLuong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:09:49.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "DatabaseConnection.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\DatabaseConnection.cs",
+              "RelativeToolTip": "DatabaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:01:53.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmBaoCao.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmBaoCao.cs",
+              "RelativeDocumentMoniker": "View\\frmBaoCao.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmBaoCao.cs [Design]",
+              "RelativeToolTip": "View\\frmBaoCao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T03:04:37.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\UnitTestProject1\\packages.config",
+              "RelativeDocumentMoniker": "..\\UnitTestProject1\\packages.config",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\UnitTestProject1\\packages.config",
+              "RelativeToolTip": "..\\UnitTestProject1\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-29T18:23:33.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UnitTestProject1",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\UnitTestProject1\\UnitTestProject1.csproj",
+              "RelativeDocumentMoniker": "..\\UnitTestProject1\\UnitTestProject1.csproj",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\UnitTestProject1\\UnitTestProject1.csproj",
+              "RelativeToolTip": "..\\UnitTestProject1\\UnitTestProject1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-29T18:32:47.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmBanPhim.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmBanPhim.cs",
+              "RelativeDocumentMoniker": "View\\frmBanPhim.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmBanPhim.cs [Design]",
+              "RelativeToolTip": "View\\frmBanPhim.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:40:25.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuanLyCuaHangGameDienTu",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\QuanLyCuaHangGameDienTu.csproj",
+              "RelativeDocumentMoniker": "QuanLyCuaHangGameDienTu.csproj",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\QuanLyCuaHangGameDienTu.csproj",
+              "RelativeToolTip": "QuanLyCuaHangGameDienTu.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-29T18:33:22.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\UnitTestProject1\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "..\\UnitTestProject1\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\UnitTestProject1\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "..\\UnitTestProject1\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T18:35:39.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmLoa.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmLoa.cs",
+              "RelativeDocumentMoniker": "View\\frmLoa.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmLoa.cs [Design]",
+              "RelativeToolTip": "View\\frmLoa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T15:32:55.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmGiaiPhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmGiaiPhap.cs",
+              "RelativeDocumentMoniker": "View\\frmGiaiPhap.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmGiaiPhap.cs [Design]",
+              "RelativeToolTip": "View\\frmGiaiPhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:09:48.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmDangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "View\\frmDangNhap.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmDangNhap.cs",
+              "RelativeToolTip": "View\\frmDangNhap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:03:23.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmBanPhim.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmBanPhim.cs",
+              "RelativeDocumentMoniker": "View\\frmBanPhim.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmBanPhim.cs",
+              "RelativeToolTip": "View\\frmBanPhim.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:40:27.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmDungLuong.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmDungLuong.cs",
+              "RelativeDocumentMoniker": "View\\frmDungLuong.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmDungLuong.cs",
+              "RelativeToolTip": "View\\frmDungLuong.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAowCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:09:50.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmDangNhap.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmDangNhap.Designer.cs",
+              "RelativeDocumentMoniker": "View\\frmDangNhap.Designer.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmDangNhap.Designer.cs",
+              "RelativeToolTip": "View\\frmDangNhap.Designer.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAQwKMAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:03:30.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmTTBaoTri.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmTTBaoTri.cs",
+              "RelativeDocumentMoniker": "View\\frmTTBaoTri.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmTTBaoTri.cs [Design]",
+              "RelativeToolTip": "View\\frmTTBaoTri.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:01:58.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmTTCaLam.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmTTCaLam.cs",
+              "RelativeDocumentMoniker": "View\\frmTTCaLam.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\Nh\u00F3m11\\QuanLyCuaHangGameDienTu\\View\\frmTTCaLam.cs [Design]",
+              "RelativeToolTip": "View\\frmTTCaLam.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:01:57.611Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

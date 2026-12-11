@@ -1,0 +1,328 @@
+D:\C# Code\QuanLyCuaHangGameDienTu\bin\Debug\QuanLyCuaHangGameDienTu.exe.config
+D:\C# Code\QuanLyCuaHangGameDienTu\bin\Debug\QuanLyCuaHangGameDienTu.exe
+D:\C# Code\QuanLyCuaHangGameDienTu\bin\Debug\QuanLyCuaHangGameDienTu.pdb
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.csproj.AssemblyReference.cache
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.Properties.Resources.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.csproj.GenerateResource.cache
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.csproj.CoreCompileInputs.cache
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.exe
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.pdb
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMain.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTinh.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBanPhim.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoCao.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoTri.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCaLam.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChip.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChuot.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCoMH.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.frmDangNhap.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmDungLuong.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmGiaiPhap.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmLoa.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmManHinh.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTrong.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNguyenNhan.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhaBaoTri.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhanVien.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmOCung.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmODia.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmPhongChoi.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmRam.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThietBiMayTinh.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThueMay.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTinhTrang.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTocDo.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmKhachHang.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTaiKhoanNV.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTCaLam.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietCaLam.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietBaoTri.resources
+D:\C# Code\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTBaoTri.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.exe.config
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.exe
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.pdb
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.AssemblyReference.cache
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.Properties.Resources.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBanPhim.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoCao.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoTri.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCaLam.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChip.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietBaoTri.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChuot.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCoMH.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.frmDangNhap.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmDungLuong.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmGiaiPhap.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmLoa.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMain.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmManHinh.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTinh.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTrong.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNguyenNhan.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhaBaoTri.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhanVien.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmOCung.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmODia.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmPhongChoi.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmRam.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThietBiMayTinh.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThueMay.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTinhTrang.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTocDo.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmKhachHang.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTaiKhoanNV.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTBaoTri.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTCaLam.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietCaLam.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.GenerateResource.cache
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.exe
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.pdb
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.exe.config
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.exe
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.pdb
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.AssemblyReference.cache
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.Properties.Resources.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBanPhim.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoCao.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoTri.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCaLam.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChip.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietBaoTri.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChuot.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCoMH.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.frmDangNhap.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmDungLuong.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmGiaiPhap.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmLoa.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMain.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmManHinh.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTinh.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTrong.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNguyenNhan.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhaBaoTri.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhanVien.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmOCung.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmODia.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmPhongChoi.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmRam.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThietBiMayTinh.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThueMay.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTinhTrang.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTocDo.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmKhachHang.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTaiKhoanNV.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTBaoTri.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTCaLam.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietCaLam.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.GenerateResource.cache
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.CoreCompileInputs.cache
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.exe
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.pdb
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.ResolveComReference.cache
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.frmTimKiemMayTinh.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemPhongChoi.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemNhanVien.resources
+D:\Tài liệu đại học\Năm hai\Kỳ 2 năm 2\.NET\BTL-C#\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemBaoTri.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.ResolveComReference.cache
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemBaoTri.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.frmTimKiemMayTinh.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemNhanVien.resources
+C:\Users\LOQ\Downloads\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemPhongChoi.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.exe.config
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.exe
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.pdb
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.AssemblyReference.cache
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.ResolveComReference.cache
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemBaoTri.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.frmTimKiemMayTinh.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.Properties.Resources.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBanPhim.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoCao.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoTri.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCaLam.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChip.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietBaoTri.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChuot.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCoMH.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.frmDangNhap.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmDungLuong.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmGiaiPhap.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmLoa.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMain.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmManHinh.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTinh.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTrong.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNguyenNhan.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhaBaoTri.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhanVien.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmOCung.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmODia.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmPhongChoi.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmRam.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThietBiMayTinh.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThueMay.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemNhanVien.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemPhongChoi.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTinhTrang.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTocDo.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmKhachHang.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTaiKhoanNV.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTBaoTri.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTCaLam.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietCaLam.resources
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.GenerateResource.cache
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.CoreCompileInputs.cache
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.exe
+D:\C# Code\QL 1\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.pdb
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.exe.config
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.exe
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.pdb
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.AssemblyReference.cache
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.ResolveComReference.cache
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemBaoTri.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.frmTimKiemMayTinh.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.Properties.Resources.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBanPhim.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoCao.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoTri.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCaLam.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChip.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietBaoTri.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChuot.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCoMH.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.frmDangNhap.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmDungLuong.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmGiaiPhap.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmLoa.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMain.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmManHinh.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTinh.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTrong.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNguyenNhan.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhaBaoTri.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhanVien.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmOCung.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmODia.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmPhongChoi.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmRam.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThietBiMayTinh.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThueMay.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemNhanVien.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemPhongChoi.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTinhTrang.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTocDo.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmKhachHang.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTaiKhoanNV.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTBaoTri.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTCaLam.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietCaLam.resources
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.GenerateResource.cache
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.CoreCompileInputs.cache
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.exe
+D:\C# Code\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.pdb
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.exe.config
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.exe
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\bin\Debug\QuanLyCuaHangGameDienTu.pdb
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.AssemblyReference.cache
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.ResolveComReference.cache
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemBaoTri.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.frmTimKiemMayTinh.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.Properties.Resources.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBanPhim.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoCao.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoTri.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCaLam.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChip.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietBaoTri.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChuot.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCoMH.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.frmDangNhap.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmDungLuong.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmGiaiPhap.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmLoa.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMain.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmManHinh.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTinh.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTrong.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNguyenNhan.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhaBaoTri.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhanVien.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmOCung.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmODia.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmPhongChoi.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmRam.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThietBiMayTinh.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThueMay.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemNhanVien.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemPhongChoi.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTinhTrang.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTocDo.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmKhachHang.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTaiKhoanNV.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTBaoTri.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTCaLam.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietCaLam.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.GenerateResource.cache
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.exe
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu (1)\obj\Debug\QuanLyCuaHangGameDienTu.pdb
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\QuanLyCuaHangGameDienTu.exe.config
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\QuanLyCuaHangGameDienTu.exe
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\QuanLyCuaHangGameDienTu.pdb
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\Castle.Core.dll
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\Newtonsoft.Json.dll
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\SeleniumExtras.PageObjects.dll
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\WebDriver.dll
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\WebDriver.Support.dll
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\Castle.Core.xml
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\Newtonsoft.Json.pdb
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\Newtonsoft.Json.xml
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\WebDriver.xml
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\bin\Debug\WebDriver.Support.xml
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.csproj.AssemblyReference.cache
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.csproj.ResolveComReference.cache
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemBaoTri.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.frmTimKiemMayTinh.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.Properties.Resources.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBanPhim.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoCao.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmBaoTri.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCaLam.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChip.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietBaoTri.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChuot.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmCoMH.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.frmDangNhap.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmDungLuong.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmGiaiPhap.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmLoa.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMain.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmManHinh.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTinh.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmMayTrong.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNguyenNhan.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhaBaoTri.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmNhanVien.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmOCung.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmODia.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmPhongChoi.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmRam.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThietBiMayTinh.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmThueMay.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemNhanVien.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTimKiemPhongChoi.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTinhTrang.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTocDo.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmKhachHang.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTaiKhoanNV.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTBaoTri.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmTTCaLam.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.View.frmChiTietCaLam.resources
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.csproj.GenerateResource.cache
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCu.C82DDB73.Up2Date
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.exe
+C:\Users\LOQ\Desktop\Nhóm11\QuanLyCuaHangGameDienTu\obj\Debug\QuanLyCuaHangGameDienTu.pdb
