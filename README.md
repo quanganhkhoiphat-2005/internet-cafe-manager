@@ -13,6 +13,3 @@ Desktop application developed using C# WinForms for managing an electronic game 
 
 Automated UI testing was implemented using MSTest and WinAppDriver.
 
-## Author
-
-Dang Duc Manh
